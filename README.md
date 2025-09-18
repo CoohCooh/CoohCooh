@@ -52,14 +52,6 @@ Sou um desenvolvedor apaixonado por criar soluções inovadoras e eficientes. Ad
   <img src="https://activity-graph.herokuapp.com/graph?username=CoohCooh&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
 </div>
 
-## 🌟 Projetos em Destaque
-
-<div align="center">
-  <a href="https://github.com/CoohCooh/hydra-gamefolder">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=CoohCooh&repo=hydra-gamefolder&theme=tokyonight" />
-  </a>
-</div>
-
 ## 📫 Como me encontrar
 
 <div align="center">
