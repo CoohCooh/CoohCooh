@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Desenvolvedor+Full+Stack;Apaixonado+por+Tecnologia;Sempre+Aprendendo+Algo+Novo!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=500&height=75&lines=Desenvolvedor+Back-End;Apaixonado+por+programa%C3%A7%C3%A3o+e+astronomia;Estou+sempre+aprendendo+coisas+novas!" alt="Typing SVG" />
 </div>
 
 ## 🚀 Sobre Mim
@@ -18,25 +18,22 @@ Sou um desenvolvedor apaixonado por criar soluções inovadoras e eficientes. Ad
 
 <div align="center">
 
-### Linguagens que utilizo
-[![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://nodejs.org)
-[![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
-
 ### Frontend
 [![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://html5up.net)
-[![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://html5up.net)
+[![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css&logoColor=white)](https://html5up.net)
 
 ### Backend
-[![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
+[![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://nodejs.org)
+[![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 
 ### Banco de Dados
 [![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)](https://mongodb.com)
 [![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)](https://www.mysql.com)
+[![MariaDB](https://img.shields.io/badge/-MariaDB-b36f2b?style=flat-square&logo=mariadb&logoColor=white)](https://mariadb.org)
 
 ### Ferramentas
 [![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/)
-[![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com)
-[![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)](https://code.visualstudio.com)
+[![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
 
 </div>
 
@@ -46,26 +43,17 @@ Sou um desenvolvedor apaixonado por criar soluções inovadoras e eficientes. Ad
   <img src="https://github-profile-trophy.vercel.app/?username=CoohCooh&theme=tokyonight&row=1&column=6" alt="GitHub Trophies" />
 </div>
 
-## 📈 Atividade
-
-<div align="center">
-  <img src="https://activity-graph.herokuapp.com/graph?username=CoohCooh&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
-</div>
-
 ## 📫 Como me encontrar
 
 <div align="center">
 
-[![Twitter (Em Breve)](https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](#)
+[![X](https://img.shields.io/badge/-X%20(Twitter)-1DA1F2?style=for-the-badge&logo=x&logoColor=white)](https://x.com/CoohCoohOFC)
 [![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/lorenzo_ti_es)
+[![Patreon](https://img.shields.io/badge/-Patreon-ffa500?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/CoohCooh)
 
 </div>
 
 ---
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=CoohCooh&color=blueviolet&style=flat-square&label=Visualizações+do+Perfil" alt="Profile Views" />
-</div>
 
 <div align="center">
   <h3>💭 "O código é poesia em movimento" 💭</h3>
