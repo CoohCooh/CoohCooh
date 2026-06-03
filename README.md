@@ -40,7 +40,9 @@ Sou um desenvolvedor apaixonado por criar soluções inovadoras e eficientes. Ad
 ## 🏆 Conquistas
 
 <div align="center">
-  [![GitHub Trophies](https://github-profile-trophy-unserori.vercel.app/?username=CoohCooh&theme=onedark)](https://github.com/CoohCooh)
+
+[![GitHub Trophies](https://github-profile-trophy-unserori.vercel.app/?username=CoohCooh&theme=onedark)](https://github.com/CoohCooh)
+
 </div>
 
 ## 📫 Como me encontrar
