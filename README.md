@@ -40,7 +40,7 @@ Sou um desenvolvedor apaixonado por criar soluções inovadoras e eficientes. Ad
 ## 🏆 Conquistas
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=CoohCooh&theme=tokyonight&row=1&column=6" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy-unserori.vercel.app/?username=CoohCooh&theme=onedark" alt="GitHub Trophies" />
 </div>
 
 ## 📫 Como me encontrar
