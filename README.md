@@ -48,9 +48,8 @@ Sou um desenvolvedor apaixonado por criar soluções inovadoras e eficientes. Ad
 
 <div align="center">
 
-[![X](https://img.shields.io/badge/-X%20(Twitter)-1DA1F2?style=for-the-badge&logo=x&logoColor=white)](https://x.com/CoohCoohOFC)
 [![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/lorenzo_ti_es)
-[![Patreon](https://img.shields.io/badge/-Patreon-ffa500?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/CoohCooh)
+[![Youtube]https://img.shields.io/badge/-Youtube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CDTeamBR)
 
 </div>
 
